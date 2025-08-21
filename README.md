@@ -9,7 +9,7 @@
    ```
 3. Run the script:
    ```powershell
-   .\IR.ps1
+   .\IR_Script.ps1
    ```
 
 
